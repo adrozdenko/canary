@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon-1024.png" width="140" alt="Canary app icon">
+</p>
+
 # 🐤 Canary
 
 > A tiny macOS menu bar app that warns you **before** your Mac kernel-panics — and keeps a flight recorder so that if it dies anyway, you finally know why.
